@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Informatics.MauiDbClient.Pages.WorkoutsPage"
+             BackgroundColor="#1B1D23"
+             Title="Workouts">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Border Stroke="#323844" StrokeShape="RoundRectangle 14" BackgroundColor="#242831" Padding="16">
+                <VerticalStackLayout Spacing="14">
+                    <Label Text="Workouts" FontSize="44" FontAttributes="Bold" TextColor="White" />
+
+                    <Button Text="Create Workout"
+                            Clicked="OnCreateWorkoutClicked"
+                            BackgroundColor="#F5A623"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            HorizontalOptions="Start" />
+
+                    <Label Text="•  2026-02-15 - Leg Day   ⬜ Not completed" TextColor="White" FontSize="30" />
+                    <Label Text="•  2026-02-12 - Push Day   ✅ Completed" TextColor="#4CC36B" FontSize="30" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

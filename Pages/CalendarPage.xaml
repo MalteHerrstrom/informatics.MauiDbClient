@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Informatics.MauiDbClient.Pages.CalendarPage"
+             BackgroundColor="#1B1D23"
+             Title="Calendar">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Label Text="February 2026"
+                   FontSize="38"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+
+            <Border Stroke="#323844"
+                    StrokeShape="RoundRectangle 14"
+                    BackgroundColor="#242831"
+                    Padding="18">
+                <Grid ColumnSpacing="8" RowSpacing="8">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <Label Text="Mon" Grid.Row="0" Grid.Column="0" TextColor="#A4AAB6" HorizontalOptions="Center" />
+                    <Label Text="Tue" Grid.Row="0" Grid.Column="1" TextColor="#A4AAB6" HorizontalOptions="Center" />
+                    <Label Text="Wed" Grid.Row="0" Grid.Column="2" TextColor="#A4AAB6" HorizontalOptions="Center" />
+                    <Label Text="Thu" Grid.Row="0" Grid.Column="3" TextColor="#A4AAB6" HorizontalOptions="Center" />
+                    <Label Text="Fri" Grid.Row="0" Grid.Column="4" TextColor="#A4AAB6" HorizontalOptions="Center" />
+                    <Label Text="Sat" Grid.Row="0" Grid.Column="5" TextColor="#A4AAB6" HorizontalOptions="Center" />
+                    <Label Text="Sun" Grid.Row="0" Grid.Column="6" TextColor="#A4AAB6" HorizontalOptions="Center" />
+
+                    <Label Text="2" Grid.Row="1" Grid.Column="0" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="3" Grid.Row="1" Grid.Column="1" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="4" Grid.Row="1" Grid.Column="2" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="5" Grid.Row="1" Grid.Column="3" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="6" Grid.Row="1" Grid.Column="4" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="7" Grid.Row="1" Grid.Column="5" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="8" Grid.Row="1" Grid.Column="6" TextColor="White" HorizontalOptions="Center" />
+
+                    <Label Text="9" Grid.Row="2" Grid.Column="0" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="10" Grid.Row="2" Grid.Column="1" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="11" Grid.Row="2" Grid.Column="2" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="12" Grid.Row="2" Grid.Column="3" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="13" Grid.Row="2" Grid.Column="4" TextColor="#F5A623" HorizontalOptions="Center" FontAttributes="Bold" />
+                    <Label Text="14" Grid.Row="2" Grid.Column="5" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="15" Grid.Row="2" Grid.Column="6" TextColor="White" HorizontalOptions="Center" />
+
+                    <Label Text="16" Grid.Row="3" Grid.Column="0" TextColor="#F5A623" HorizontalOptions="Center" FontAttributes="Bold" />
+                    <Label Text="17" Grid.Row="3" Grid.Column="1" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="18" Grid.Row="3" Grid.Column="2" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="19" Grid.Row="3" Grid.Column="3" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="20" Grid.Row="3" Grid.Column="4" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="21" Grid.Row="3" Grid.Column="5" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="22" Grid.Row="3" Grid.Column="6" TextColor="White" HorizontalOptions="Center" />
+
+                    <Label Text="23" Grid.Row="4" Grid.Column="0" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="24" Grid.Row="4" Grid.Column="1" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="25" Grid.Row="4" Grid.Column="2" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="26" Grid.Row="4" Grid.Column="3" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="27" Grid.Row="4" Grid.Column="4" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="28" Grid.Row="4" Grid.Column="5" TextColor="White" HorizontalOptions="Center" />
+                    <Label Text="1" Grid.Row="4" Grid.Column="6" TextColor="#7E8594" HorizontalOptions="Center" />
+                </Grid>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

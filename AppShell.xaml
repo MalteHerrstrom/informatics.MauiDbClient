@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Informatics.MauiDbClient.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Informatics.MauiDbClient"
+    Shell.FlyoutBehavior="Disabled"
+    Title="Lift2Live">
+
+    <TabBar>
+        <ShellSection Title="Home">
+            <ShellContent ContentTemplate="{DataTemplate local:Pages.HomePage}" />
+        </ShellSection>
+        <ShellSection Title="Calendar">
+            <ShellContent ContentTemplate="{DataTemplate local:Pages.CalendarPage}" />
+        </ShellSection>
+        <ShellSection Title="Exercises">
+            <ShellContent ContentTemplate="{DataTemplate local:Pages.ExercisesPage}" />
+        </ShellSection>
+        <ShellSection Title="Workouts">
+            <ShellContent ContentTemplate="{DataTemplate local:Pages.WorkoutsPage}" />
+        </ShellSection>
+        <ShellSection Title="Profile">
+            <ShellContent ContentTemplate="{DataTemplate local:Pages.ProfilePage}" />
+        </ShellSection>
+    </TabBar>
+</Shell>

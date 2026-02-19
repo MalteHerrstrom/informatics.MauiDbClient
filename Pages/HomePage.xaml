@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Informatics.MauiDbClient.Pages.HomePage"
+             BackgroundColor="#1B1D23"
+             Title="Home">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Grid ColumnDefinitions="*,Auto">
+                <Image Source="lift2live_logo.png"
+                       HeightRequest="170"
+                       Aspect="AspectFit"
+                       HorizontalOptions="Center" />
+                <Label Grid.Column="1"
+                       Text="Logged in as demo demo"
+                       TextColor="#D2D2D2"
+                       FontSize="14"
+                       VerticalOptions="Start" />
+            </Grid>
+
+            <Border Stroke="#323844"
+                    StrokeShape="RoundRectangle 14"
+                    BackgroundColor="#242831"
+                    Padding="24">
+                <Grid HeightRequest="420">
+                    <Image Source="dotnet_bot.png"
+                           Opacity="0.18"
+                           Aspect="AspectFill" />
+                    <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                        <Label Text="&quot;You miss 100% of the shots you don't take.&quot;"
+                               FontAttributes="Bold"
+                               FontSize="48"
+                               HorizontalTextAlignment="Center"
+                               TextColor="White" />
+                        <Label Text="- Wayne Gretzky"
+                               FontSize="30"
+                               HorizontalTextAlignment="Center"
+                               TextColor="#6EC6FF" />
+                    </VerticalStackLayout>
+                </Grid>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

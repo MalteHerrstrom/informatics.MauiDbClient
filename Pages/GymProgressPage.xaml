@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Informatics.MauiDbClient.Pages.GymProgressPage"
+             BackgroundColor="#1B1D23"
+             Title="Gym Progress">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Border Stroke="#323844" StrokeShape="RoundRectangle 14" BackgroundColor="#242831" Padding="16">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="Gym Progress" FontSize="44" FontAttributes="Bold" TextColor="White" />
+                    <Label Text="Manual tracking only."
+                           TextColor="#D2D2D2"
+                           FontSize="30" />
+
+                    <HorizontalStackLayout Spacing="8">
+                        <Picker WidthRequest="220" Title="Deadlift" BackgroundColor="#2E333D" TextColor="White" />
+                        <Button Text="Refresh" BackgroundColor="#F5A623" TextColor="White" />
+                        <Button Text="Add Manual Entry" BackgroundColor="#F5A623" TextColor="White" />
+                    </HorizontalStackLayout>
+
+                    <Grid ColumnDefinitions="*,*,*" ColumnSpacing="8">
+                        <Border Stroke="#323844" BackgroundColor="#2B2F39" Padding="10"><Label Text="EXERCISE&#10;Deadlift" TextColor="White" FontAttributes="Bold" /></Border>
+                        <Border Grid.Column="1" Stroke="#323844" BackgroundColor="#2B2F39" Padding="10"><Label Text="DAYS TRAINED&#10;0" TextColor="White" FontAttributes="Bold" /></Border>
+                        <Border Grid.Column="2" Stroke="#323844" BackgroundColor="#2B2F39" Padding="10"><Label Text="1RM&#10;168.0 kg" TextColor="White" FontAttributes="Bold" /></Border>
+                    </Grid>
+
+                    <Border Stroke="#323844" BackgroundColor="#20242C" Padding="16">
+                        <VerticalStackLayout>
+                            <Label Text="Development Graph (simple placeholder)" TextColor="White" FontAttributes="Bold" />
+                            <BoxView HeightRequest="220" BackgroundColor="#1A1D24" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Button Text="Back to Profile"
+                            Clicked="OnBackClicked"
+                            HorizontalOptions="Start"
+                            BackgroundColor="#444B57"
+                            TextColor="White" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Informatics.MauiDbClient.Pages.ExercisesPage"
+             BackgroundColor="#1B1D23"
+             Title="Exercises">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Border Stroke="#323844" StrokeShape="RoundRectangle 14" BackgroundColor="#242831" Padding="16">
+                <VerticalStackLayout Spacing="14">
+                    <Label Text="Exercises" FontSize="44" FontAttributes="Bold" TextColor="White" />
+
+                    <Grid ColumnDefinitions="2*,2*,2*,Auto" ColumnSpacing="8">
+                        <Entry Placeholder="Search exercises" BackgroundColor="#2E333D" TextColor="White" PlaceholderColor="#9AA2AF" />
+                        <Picker Grid.Column="1" Title="All muscle groups" BackgroundColor="#2E333D" TextColor="White" />
+                        <Picker Grid.Column="2" Title="Sort: Name" BackgroundColor="#2E333D" TextColor="White" />
+                        <Button Grid.Column="3" Text="Apply Filters" BackgroundColor="#F5A623" TextColor="White" FontAttributes="Bold" />
+                    </Grid>
+
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="•  Barbell Curl" TextColor="White" FontSize="28" />
+                        <Label Text="•  Bench Press (Popularity: 1)" TextColor="White" FontSize="28" />
+                        <Label Text="•  Calf Raise (Popularity: 1)" TextColor="White" FontSize="28" />
+                        <Label Text="•  Deadlift" TextColor="White" FontSize="28" />
+                        <Label Text="•  Incline DB Press" TextColor="White" FontSize="28" />
+                        <Label Text="•  Lateral Raise" TextColor="White" FontSize="28" />
+                        <Label Text="•  Leg Press" TextColor="White" FontSize="28" />
+                        <Label Text="•  Plank" TextColor="White" FontSize="28" />
+                        <Label Text="•  Pull-up" TextColor="White" FontSize="28" />
+                        <Label Text="•  Row" TextColor="White" FontSize="28" />
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

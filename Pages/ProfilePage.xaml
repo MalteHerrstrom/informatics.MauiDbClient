@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Informatics.MauiDbClient.Pages.ProfilePage"
+             BackgroundColor="#1B1D23"
+             Title="Profile">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Border Stroke="#323844" StrokeShape="RoundRectangle 14" BackgroundColor="#242831" Padding="16">
+                <VerticalStackLayout Spacing="14">
+                    <Label Text="Profile" FontSize="44" FontAttributes="Bold" TextColor="White" />
+                    <Label Text="Use this section to access your manual Gym Progress."
+                           TextColor="#D2D2D2"
+                           FontSize="32" />
+
+                    <HorizontalStackLayout Spacing="8">
+                        <Button Text="Edit profile info"
+                                Clicked="OnEditProfileClicked"
+                                BackgroundColor="#F5A623"
+                                TextColor="White" />
+                        <Button Text="Open Gym Progress"
+                                Clicked="OnOpenGymProgressClicked"
+                                BackgroundColor="#F5A623"
+                                TextColor="White" />
+                    </HorizontalStackLayout>
+
+                    <VerticalStackLayout x:Name="EditPanel" IsVisible="False" Spacing="8">
+                        <Grid ColumnDefinitions="*,*,*,*,*" ColumnSpacing="8">
+                            <Entry Placeholder="First name" Text="demo" BackgroundColor="#2E333D" TextColor="White" />
+                            <Entry Grid.Column="1" Placeholder="Last name" Text="demo" BackgroundColor="#2E333D" TextColor="White" />
+                            <Entry Grid.Column="2" Placeholder="Weight" Text="100" BackgroundColor="#2E333D" TextColor="White" />
+                            <Entry Grid.Column="3" Placeholder="Height" Text="180" BackgroundColor="#2E333D" TextColor="White" />
+                            <Entry Grid.Column="4" Placeholder="Age" Text="25" BackgroundColor="#2E333D" TextColor="White" />
+                        </Grid>
+                        <HorizontalStackLayout Spacing="8">
+                            <Button Text="Save profile" BackgroundColor="#F5A623" TextColor="White" />
+                            <Button Text="Cancel" Clicked="OnCancelEditClicked" BackgroundColor="#444B57" TextColor="White" />
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
